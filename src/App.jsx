@@ -1,36 +1,42 @@
 import { useState } from "react";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "./assets/vite.svg";
-import heroImg from "./assets/hero.png";
 import "./App.css";
+import Tarjeta from "./Tarjeta";
 
 function App() {
-  const nombre = "Jetzan";
-  const carrera = "Ingeniería en Sistemas";
-  const edad = 20;
-  const mensaje = edad >= 18 ? "Eres Mayor de edad" : "Eres menor de edad";
-  return (
-    <div className="contenedor">
-      <div className="tarjeta">
-        <h1 >Mi perfil</h1>
-        <img className="imagen" src="/images/foto.jpeg" alt="Mi foto" />
-        <p>
-          <strong>Nombre: </strong>
-          {nombre}
-        </p>
-        <p>
-          <strong>Carrera: </strong>
-          {carrera}
-        </p>
-        <p>
-          <strong>Edad: </strong>
-          {edad}
-        </p>
-
-        <p>{mensaje}</p>
-      </div>
-    </div>
-  );
+  const personas = [
+    ,
+    {
+      nombre: "Carlos Pérez",
+      carrera: "Ingeniería en Sistemas",
+      edad: "22",
+      imagen: "https://randomuser.me/api/portraits/men/12.jpg",
+    },
+    {
+      nombre: "Ana López",
+      carrera: "Medicina",
+      edad: "21",
+      imagen: "https://randomuser.me/api/portraits/women/11.jpg",
+    },
+    {
+      nombre: "Luis García",
+      carrera: "Arquitectura",
+      edad: "23",
+      imagen: "https://randomuser.me/api/portraits/men/14.jpg",
+    },
+  ];
+  return <div className="contenedor">
+    {
+      personas.map((persona,index)=>(
+        <Tarjeta 
+          key={index}
+          nombre={persona.nombre}
+          carrera={persona.carrera}
+          edad={persona.edad}
+          imagen={persona.imagen}
+        />
+      ))
+    }
+  </div>;
 }
 
 export default App;
