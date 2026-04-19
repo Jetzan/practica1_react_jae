@@ -1,0 +1,39 @@
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #eaeaea;
+}
+
+
+
+.tarjeta {
+    padding: 25px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    border: 2px solid #666666;
+    background-color: #d4dcf3;
+}
+.tarjeta>h1{
+    text-decoration: underline;
+    color: black;
+}
+
+.imagen {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 2px solid #666666;
+}
+p{
+    color: #666666;
+}
+strong{
+    color: #666666;
+}
+
